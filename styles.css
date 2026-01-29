@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient(to right, black, blueviolet); 
+    border: dotted 10px;
+}
+
+
+.el1 {
+    position: fixed;
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(to right, blue, pink);
+    border-radius: 90%;
+}
+
+.el2 {
+    width: 500px;
+    height: 200px;
+    background: linear-gradient(to top, orange, black);
+    float: right;
+    margin-top: -80px;
+}
+
+.el3 {
+    width: 168vw;
+    height: 203px;
+    background: linear-gradient(to top, aquamarine, black);
+    margin-top: 20px;
+}
+
+.el4 {
+    position: absolute;
+    top: 0;
+    left: 100px;
+    width: 200px;
+    height: 100vh;
+    background: linear-gradient(to bottom, chartreuse, brown);
+}
+
+.el5 {
+    position: fixed;
+    width: 1000px;
+    height: 330px;
+    background: linear-gradient(to left, white, plum);
+    float: right;
+    margin-top: 100px;
+    border-radius: 50%;
+}
+
+.el6 {
+    width: 100px;
+    height: 100vh;
+    background: linear-gradient(to top, red, powderblue);
+    float: left;
+}
+
+.el7 {
+    display: inline-block;
+    position: absolute;
+    width: 300px;
+    height: 400vw;
+    background: linear-gradient(to right, salmon, sandybrown);
+    margin-left: 500px;
+}
+
+.el8 {
+    position: absolute;
+    top: 0;
+    right: 200px;
+    width: 100px;
+    height: 300vw;
+    background: linear-gradient(to bottom, tomato, wheat);
+}
+
+.el9 {
+    width: 80vw;
+    height: 400px;
+    background: linear-gradient(to right, yellowgreen, steelblue);
+    float: right;
+    margin-top: 100px;
+}
+
+.el10 {
+    position: fixed;
+    width: 500px;
+    height: 300px;
+    background: linear-gradient(to right, green, oldlace);
+    right: 100px;
+    bottom: 250px;
+    border-radius: 100%;
+}
